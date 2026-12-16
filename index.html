@@ -3,11 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Script Verifier — Shell Shockers Moderation Network</title>
-  <meta name="description" content="Official documentation, Privacy Policy, and Terms of Service for Script Verifier, the community script safety review Discord bot for the Shell Shockers Moderation Network.">
-  <meta property="og:title" content="Script Verifier — Shell Shockers Moderation Network">
-  <meta property="og:description" content="Automated DM-to-ticket script safety review bot, official Privacy Policy, and Terms of Service.">
-  <meta property="og:type" content="website">
+  <title>Script Verifier — Shell Shockers Script Safety Review</title>
+  <meta name="description" content="Submit Shell Shockers userscripts, files, or links via Discord DM to have them checked for safety before you run them.">
   <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body>
@@ -24,7 +21,7 @@
       <button class="mobile-toggle" id="mobile-toggle" aria-expanded="false" aria-label="Toggle navigation">&#9776;</button>
 
       <nav class="nav-links" id="nav-links" aria-label="Primary">
-        <a href="./" class="active">Overview</a>
+        <a href="./" class="active">How It Works</a>
         <a href="./privacy/">Privacy Policy</a>
         <a href="./terms/">Terms of Service</a>
         <a href="https://discord.com/oauth2/authorize?client_id=1577621810394964131&permissions=0&integration_type=0&scope=bot" target="_blank" rel="noopener noreferrer" class="nav-cta">Add to Server</a>
@@ -37,16 +34,16 @@
       <div class="container">
         <div class="badge">
           <span class="badge-dot" aria-hidden="true"></span>
-          Discord App ID: 1577621810394964131 &bull; Verified Security Workflow
+          Free Community Script Safety Check
         </div>
-        <h1>Community Script Safety Review for <span>Shell Shockers</span></h1>
+        <h1>Check Your <span>Shell Shockers</span> Scripts Before Running Them</h1>
         <p>
-          <strong>Script Verifier</strong> connects players directly with vetted community code reviewers via private Discord Direct Message tickets—checking userscripts and third-party files for token grabbers, webhook loggers, and malicious payloads before you run them.
+          Not sure if a userscript or link is safe? Direct Message <strong>Script Verifier#6726</strong> on Discord to have vetted community reviewers check it for token grabbers, loggers, and malicious code.
         </p>
         <div class="hero-actions">
-          <a href="./privacy/" class="btn btn-primary">Read Privacy Policy</a>
-          <a href="./terms/" class="btn btn-secondary">Read Terms of Service</a>
-          <a href="https://discord.com/oauth2/authorize?client_id=1577621810394964131&permissions=0&integration_type=0&scope=bot" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Authorize Bot (Zero Server Perms)</a>
+          <a href="./privacy/" class="btn btn-primary">Privacy Policy</a>
+          <a href="./terms/" class="btn btn-secondary">Terms of Service</a>
+          <a href="https://discord.com/oauth2/authorize?client_id=1577621810394964131&permissions=0&integration_type=0&scope=bot" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Add Bot to Server</a>
         </div>
       </div>
     </section>
@@ -54,32 +51,32 @@
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <h2>How Script Verification Works</h2>
-          <p>Designed around strict privacy isolation, zero server-admin permissions in partner servers, and transparent audit logging.</p>
+          <h2>How to Submit a Script</h2>
+          <p>Everything happens through Direct Messages—your submission is never posted in public channels.</p>
         </div>
 
         <div class="grid-3">
           <article class="card">
             <div class="card-icon" aria-hidden="true">1</div>
-            <h3>Private DM Submission</h3>
+            <h3>Share a Server &amp; Allow DMs</h3>
             <p>
-              Share a mutual server with <code>Script Verifier#6726</code> (or run <code>/info</code>) and DM your <code>.js</code>, <code>.txt</code>, snippet, or source link. Your submission never appears in public channels.
+              Make sure you share at least one Discord server with <code>Script Verifier#6726</code> and have server Direct Messages turned on so the bot can message you back. You can also run <code>/info</code> in any server with the bot.
             </p>
           </article>
 
           <article class="card">
             <div class="card-icon" aria-hidden="true">2</div>
-            <h3>Vetted Reviewer Inspection</h3>
+            <h3>DM Your Script or Link</h3>
             <p>
-              The bot opens an isolated staff ticket channel inside the <strong>Shell Shockers Moderation Network</strong> where verified reviewers inspect code for obfuscation, credential theft, and external exfiltration.
+              Send a Direct Message to <code>Script Verifier#6726</code> with your <code>.js</code> or <code>.txt</code> file, pasted code, or source link, along with where you found it.
             </p>
           </article>
 
           <article class="card">
             <div class="card-icon" aria-hidden="true">3</div>
-            <h3>Direct Verdict &amp; Archival</h3>
+            <h3>Get Your Verdict in DMs</h3>
             <p>
-              Reviewers message your verdict straight back to your DMs. Once closed, the active ticket channel is deleted and archived to a restricted security audit log.
+              Once a reviewer finishes inspecting the code, the bot will send your safety verdict and any helpful notes straight back to your Direct Messages.
             </p>
           </article>
         </div>
@@ -90,49 +87,49 @@
       <div class="container">
         <div class="grid-2">
           <div class="card">
-            <div class="section-header" style="margin-bottom: 1.25rem;">
-              <h2>Verification Verdict Standards</h2>
-              <p>Every reviewed script receives a clear classification in your DMs.</p>
+            <div class="section-header" style="margin-bottom: 1.15rem;">
+              <h2>What Your Verdict Means</h2>
+              <p>Every reviewed script receives one of three results in your DMs.</p>
             </div>
             <div class="verdict-list">
               <div class="verdict-item">
                 <span class="pill pill-safe">SAFE</span>
                 <div>
-                  <strong>Verified Legit:</strong> No token grabbers, Discord webhook loggers, or malicious exfiltration detected during review.
+                  <strong>Verified Legit:</strong> No token grabbers, webhook loggers, or malicious code found in the submitted script.
                 </div>
               </div>
               <div class="verdict-item">
                 <span class="pill pill-unsafe">UNSAFE</span>
                 <div>
-                  <strong>Malicious / Do Not Use:</strong> Contains credential stealers, IP/cookie loggers, obfuscated payloads, or harmful code.
+                  <strong>Malicious / Do Not Use:</strong> Contains credential stealers, loggers, or harmful behavior—delete it immediately.
                 </div>
               </div>
               <div class="verdict-item">
                 <span class="pill pill-info">NEEDS INFO</span>
                 <div>
-                  <strong>More Context Required:</strong> Full unedited source code, file attachment, or origin link needed before a call can be made.
+                  <strong>More Info Needed:</strong> Send the full unedited script file or original link so reviewers can finish checking it.
                 </div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="section-header" style="margin-bottom: 1.25rem;">
-              <h2>Security &amp; Permission Architecture</h2>
-              <p>Built on the principle of least privilege for partner communities.</p>
+            <div class="section-header" style="margin-bottom: 1.15rem;">
+              <h2>Tips for a Fast Review</h2>
+              <p>Help reviewers check your script quickly and accurately.</p>
             </div>
             <ul style="margin: 0; padding-left: 1.25rem; color: var(--text-secondary);">
               <li style="margin-bottom: 0.7rem;">
-                <strong style="color: var(--text-primary);">Zero Moderation Permissions in Partner Servers:</strong> Invited with <code>permissions=0</code> and <code>scope=bot</code> solely to enable mutual-server DMs and the global <code>/info</code> help command.
+                <strong style="color: var(--text-primary);">Send the full file:</strong> Attach the original <code>.js</code> or <code>.txt</code> file instead of partial screenshots whenever possible.
               </li>
               <li style="margin-bottom: 0.7rem;">
-                <strong style="color: var(--text-primary);">Guild-Locked Staff Commands:</strong> Moderation tools (<code>/claim</code>, <code>/reply</code>, <code>/dm</code>, <code>/note</code>, <code>/status</code>, <code>/close</code>) exist exclusively inside the private review server.
+                <strong style="color: var(--text-primary);">Include where you got it:</strong> Mention the website, GreasyFork/GitHub link, or user who sent it to you.
               </li>
               <li style="margin-bottom: 0.7rem;">
-                <strong style="color: var(--text-primary);">Mention Lockdown:</strong> The bot explicitly strips <code>@everyone</code>, <code>@here</code>, and user mentions from forwarded user DMs.
+                <strong style="color: var(--text-primary);">Keep DMs open:</strong> Reviewers may DM you a follow-up question if a link is broken or incomplete.
               </li>
               <li>
-                <strong style="color: var(--text-primary);">No Data Brokers or AI Training:</strong> Submitted scripts and Discord user metadata are never sold or used to train machine learning models.
+                <strong style="color: var(--text-primary);">No server admin permissions needed:</strong> Server owners can add the bot with zero moderation permissions just to let members DM it and use <code>/info</code>.
               </li>
             </ul>
           </div>
@@ -143,35 +140,33 @@
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <h2>Official Legal Documentation</h2>
-          <p>Clean, extensionless endpoints (<code>/privacy</code> and <code>/terms</code>) ready for the Discord Developer Portal.</p>
+          <h2>Policies</h2>
+          <p>Review our Privacy Policy and Terms of Service before using Script Verifier.</p>
         </div>
 
         <div class="grid-2">
           <article class="card legal-card">
             <div>
-              <span class="badge" style="margin-bottom: 0.75rem;">Endpoint: /privacy</span>
               <h3>Privacy Policy</h3>
               <p>
-                Details exactly what Discord account identifiers, Direct Message text, and file attachments Script Verifier processes, how audit transcripts are stored, and how to request data deletion.
+                Learn what basic Discord info and DM submissions are processed to review your script and how to request removal of your data.
               </p>
             </div>
             <div class="legal-card-footer">
-              <a href="./privacy/" class="btn btn-primary">Open Privacy Policy &rarr;</a>
+              <a href="./privacy/" class="btn btn-primary">Read Privacy Policy &rarr;</a>
               <button type="button" class="btn btn-secondary" data-copy-page="./privacy">Copy /privacy URL</button>
             </div>
           </article>
 
           <article class="card legal-card">
             <div>
-              <span class="badge" style="margin-bottom: 0.75rem;">Endpoint: /terms</span>
               <h3>Terms of Service</h3>
               <p>
-                Governs your use of the Script Verifier bot and <code>/info</code> command, acceptable submission rules, third-party server integration terms, and verification warranty disclaimers.
+                Rules for submitting scripts, acceptable use guidelines, and important disclaimers about community code reviews.
               </p>
             </div>
             <div class="legal-card-footer">
-              <a href="./terms/" class="btn btn-primary">Open Terms of Service &rarr;</a>
+              <a href="./terms/" class="btn btn-primary">Read Terms of Service &rarr;</a>
               <button type="button" class="btn btn-secondary" data-copy-page="./terms">Copy /terms URL</button>
             </div>
           </article>
@@ -183,10 +178,10 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div>
-        &copy; 2026 Shell Shockers Moderation Network &bull; <strong>Script Verifier</strong> (<code>1577621810394964131</code>). Not affiliated with Blue Wizard Digital.
+        &copy; 2026 Shell Shockers Moderation Network &bull; <strong>Script Verifier</strong>. Not affiliated with Blue Wizard Digital.
       </div>
       <div class="footer-links">
-        <a href="./">Overview</a>
+        <a href="./">How It Works</a>
         <a href="./privacy/">Privacy Policy</a>
         <a href="./terms/">Terms of Service</a>
       </div>
